@@ -1,4 +1,4 @@
-# Write a program that acceps two numbers from user and prints their: Addition
+# Q9: Write a program to take user's name and age and display:
 
 Name = input("Enter your name:")
 Age = int(input("Enter your age: "))
